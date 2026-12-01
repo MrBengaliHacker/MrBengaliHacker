@@ -21,7 +21,7 @@
 
 ---
 
-## Featured Projects
+## 🌟 Featured Projects
 
 ### [Akshar Blog Platform](https://github.com/MrBengaliHacker/akshar-blog-platform)
 `React 19` • `Express 5` • `MongoDB Atlas` • `Google Gemini API` • `Swagger`
@@ -59,7 +59,7 @@ An AI-powered developer tool that evaluates resumes against job descriptions, ca
   
 ---
 
-## Tech Stack
+## 🚀 Tech Stack
 
 **Languages**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -102,13 +102,8 @@ An AI-powered developer tool that evaluates resumes against job descriptions, ca
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img src="https://ghstats.dev/api/card?username=MrBengaliHacker&theme=midnight_sakura" alt="GitHub Stats Card" />
-
-<br/><br/>
-
-<img src="https://ghstats.dev/api/langs?username=MrBengaliHacker&theme=midnight_sakura&max_langs=6" alt="Top Languages" />
-
+  <img src="./profile/stats.svg" alt="GitHub Stats" height="165" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" height="165" />
 </div>
 
 ---
