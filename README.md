@@ -35,7 +35,7 @@ A production-oriented, full-stack blogging platform featuring hardened authentic
 
 ---
 
-### [SubCore — Subscription Management API](https://github.com/MrBengaliHacker/subcore)
+### [SubCore — Subscription Management API](https://github.com/MrBengaliHacker/subscription-tracker)
 `Node.js` • `Express.js` • `PostgreSQL (Supabase)` • `Arcjet` • `Upstash Workflow`
 
 A backend subscription tracking and lifecycle management API designed for secure session handling and automated billing notifications.
@@ -43,7 +43,7 @@ A backend subscription tracking and lifecycle management API designed for secure
 - **Auth & Bot Protection:** Dual-token JWT authentication with refresh-token rotation, layered with Arcjet rate limiting and automated bot detection.
 - **Automated Workflows:** Event-driven renewal reminders and transactional email pipelines powered by Upstash Workflow and Nodemailer.
 - **Database Architecture:** Relational schema design in PostgreSQL (Supabase) with strict data constraints and centralized error handling.
-- **Links:** [Source Code](https://github.com/MrBengaliHacker/subcore)
+- **Links:** [Source Code](https://github.com/MrBengaliHacker/subscription-tracker)
 
 ---
 
