@@ -2,17 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Ritam%20Mondal&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Backend%20Security%20and%20AI%20Systems&descAlignY=58&descColor=58a6ff&animation=fadeIn" width="100%"/>
 </div>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/ritam-mondal-677944322/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ritammondal700144@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://discord.com/users/1239082509589942374" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://dev-portfolio-hazel-gamma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ritam-mondal-677944322/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:ritammondal700144@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://discord.com/users/1239082509589942374"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
 
 <p align="center">
   Full-stack engineer focused on building secure REST APIs, modern React 19 interfaces, and token-aware AI integrations.<br/>
@@ -57,6 +52,14 @@ An AI-powered developer tool that evaluates resumes against job descriptions, ca
 - **State & Storage Architecture:** Managed application state and upload workflows using Zustand 5, with user history and session persistence through Puter KV storage and file system APIs.
 - **Links:** [Live Application](https://resumelens-tau.vercel.app) • [Source Code](https://github.com/MrBengaliHacker/resumelens)
   
+---
+
+## 🧩 Open Source & Problem Solving
+
+- **[quickdrawjs/quickdraw](https://github.com/quickdrawjs/quickdraw)** (`Merged PR`) — Contributed a merged pull request improving repository functionality and codebase quality.
+- **[Accord Project (`@accordproject/apap`)](https://github.com/accordproject/apap)** (`Submitted PR`) — Submitted an open-source pull request to standard template and protocol infrastructure.
+- **[LeetCodeVault](https://github.com/MrBengaliHacker/LeetCodeVault)** (`C++`) — 100+ documented Data Structures & Algorithms solutions organized by reusable patterns (`PATTERNS.md`) • **LeetCode 50-Day & 100-Day Badges**.
+
 ---
 
 ## 🚀 Tech Stack
