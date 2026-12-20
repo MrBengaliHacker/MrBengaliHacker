@@ -109,6 +109,12 @@ An AI-powered developer tool that evaluates resumes against job descriptions, ca
   <img src="./profile/top-langs.svg" alt="Top Languages" height="165" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="./profile/streak.svg" alt="GitHub Streak" height="165" />
+</div>
+
 ---
 
 <details>
