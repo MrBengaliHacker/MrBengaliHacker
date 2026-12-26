@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ritam Mondal&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 18, Total Commits  : 670, Total PRs: 7, Total PRs Merged: 3, Merged PRs Percentage: 42.86, Total PRs Reviewed: 0, Total Issues: 3, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Stars Earned: 18, Total Commits  : 671, Total PRs: 7, Total PRs Merged: 3, Merged PRs Percentage: 42.86, Total PRs Reviewed: 0, Total Issues: 3, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 192.14542585130542;
+        stroke-dashoffset: 192.12718380864814;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >670</text>
+      >671</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
